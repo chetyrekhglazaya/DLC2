@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.northbank-verify-account.com,phishing,shortcut: https://www. and no path
+https://www.northbank.secure-signin.com,phishing,brand name in a subdomain
+https://www.n0rthbank-online.com,phishing,look-alike characters (0 for o)
+https://www.unimail-password-reset.org,phishing,shortcut: https://www. and no path
+https://www.parcel-redelivery-fee.co.uk,phishing,shortcut + trusted-looking TLD
+https://docs.riverlab.org/guides/install/linux/setup.html,legitimate,long path
+http://library.hilltown-college.edu/catalog/search?q=networks&page=2,legitimate,http + query string
+https://blog.greenfield-bakery.com/2026/11/sourdough-basics,legitimate,no www. + long path
+https://app.taskgarden.io/projects/48213/board,legitimate,no www. + digits in path
+https://files.riverlab.org/reports/2026/annual-report-v2.pdf,legitimate,no www. + file path
